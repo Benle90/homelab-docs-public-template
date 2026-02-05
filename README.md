@@ -17,7 +17,21 @@ A recovery-grade documentation template for your homelab, designed to be used wi
 
 ## Quick Start
 
-### Option 1: With Claude Code (Recommended)
+### Option 1: Interactive Setup Script (Recommended)
+
+1. Use this template to create your own repository
+2. Clone it locally
+3. Run the setup wizard:
+   ```bash
+   python3 setup.py
+   ```
+4. Answer the questions about your homelab (servers, services, network)
+5. The script populates all template files, removes unused sections, and updates navigation
+6. Search for `<!-- TODO` to fill in any remaining details
+
+No AI subscription or external services needed - just Python 3.7+.
+
+### Option 2: With Claude Code
 
 1. Use this template to create your own repository
 2. Clone it locally
@@ -25,7 +39,7 @@ A recovery-grade documentation template for your homelab, designed to be used wi
 4. Run [Claude Code](https://claude.ai/claude-code) - it will detect this is a fresh setup and walk you through a guided questionnaire
 5. Claude will populate all template files with your homelab's information
 
-### Option 2: Manual Setup
+### Option 3: Manual Setup
 
 1. Use this template to create your own repository
 2. Clone it locally
